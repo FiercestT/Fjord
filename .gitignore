@@ -1,0 +1,9 @@
+/build/
+/out/
+/.vs/
+/.cache/
+/compile_commands.json
+/Torden/
+*.o
+*.obj
+*.pdb
